@@ -30,5 +30,5 @@
 	url = https://github.com/damurka/kpp2019
 [submodule "quire"]
 	path = quire
-	url = https://github.com/damurka/quire
+	url = https://github.com/damurka/quire-r
 	branch = main
