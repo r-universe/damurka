@@ -22,6 +22,9 @@
 	path = datasuite.ui
 	url = https://github.com/damurka/datasuite.ui
 	branch = main
+[submodule "docly"]
+	path = docly
+	url = https://github.com/damurka/docly-r
 [submodule "khisr"]
 	path = khisr
 	url = https://github.com/damurka/khisr
